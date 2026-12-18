@@ -1,0 +1,29 @@
+# Raw and exported data (too large for Git; re-download from BTS)
+data/*
+!data/README.md
+*.csv
+*.zip
+*.parquet
+
+# Power BI temporary / lock files
+~$*.pbix
+*.pbix.lock
+powerbi/data/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Databricks / secrets
+.databricks/
+.env
+*.token
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
